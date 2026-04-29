@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>송제석 | 의료 AI 엔지니어</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+  <!-- Opening Splash -->
+  <div id="splash">
+    <div class="splash-bg"></div>
+    <div class="splash-content">
+      <div class="splash-logo">SJS.dev</div>
+      <div class="splash-divider"></div>
+      <p class="splash-name">어서오세요</p>
+      <p class="splash-role">송제석입니다</p>
+      <div class="splash-bar-wrap">
+        <div class="splash-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gradient blobs -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="container">
+      <span class="nav-logo">SJS.dev</span>
+      <ul class="nav-links">
+        <li><a href="#journey">나의 이야기</a></li>
+        <li><a href="#about">소개</a></li>
+        <li><a href="#projects">프로젝트</a></li>
+        <li><a href="#experience">경험 & 경력</a></li>
+        <li><a href="#contact">연락</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <div class="hero-tag">의료 AI 엔지니어 지망생</div>
+          <h1>간호사에서<br /><span>의료 AI 개발자</span>로</h1>
+          <p>의료 현장에서 쓰이는 시스템에 AI가 더해지면, 같은 시간에 더 많은 환자를 더 안전하게 볼 수 있다고 믿습니다. 그 가능성을 위해 개발자로 전환 중입니다. 현장의 언어로 문제를 정의하고, 코드로 답합니다.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">프로젝트 보기 →</a>
+            <a href="#contact" class="btn btn-outline">연락하기</a>
+          </div>
+        </div>
+        <div class="hero-photo-wrap">
+          <div class="hero-photo-ring">
+            <img src="./images/profile.jpeg" alt="송제석 프로필 사진" class="hero-photo" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journey -->
+  <section id="journey">
+    <div class="container reveal">
+      <p class="section-label">My Journey</p>
+      <h2 class="section-title">병원에서 <span class="gradient-text">AI 엔지니어</span>로</h2>
+      <div class="journey-wrap">
+
+        <!-- 이미지 -->
+        <div class="journey-img-wrap">
+          <img src="./images/clinical.jpeg" alt="임상 현장" class="journey-img" />
+          <div class="journey-img-overlay">
+            <span class="journey-overlay-badge">🏥 임상 현장</span>
+          </div>
+          <div class="journey-arrow">→</div>
+        </div>
+
+        <!-- 스토리 -->
+        <div class="journey-story">
+
+          <div class="journey-step">
+            <div class="jstep-icon">🩺</div>
+            <div class="jstep-body">
+              <h4>현장에서 구조적 문제를 발견했습니다</h4>
+              <p>인터벤션 영상의학 센터에서 근무하며, EMR 내 정형 데이터(처방·검사결과)와 비정형 기록(간호기록·경과기록)이 분리된 채 연결되지 않는다는 점을 매일 체감했습니다. 비정형 기록은 작성자마다 표현 방식이 달라 같은 환자 상태도 해석에 추가 시간이 필요했고, 다수 환자를 동시에 담당하는 환경에서 정보 파악이 충분히 이루어지지 않는 상황도 반복됐습니다. 5개 기관 실습에서도 동일한 구조적 한계를 확인했습니다.</p>
+            </div>
+          </div>
+
+          <div class="journey-step">
+            <div class="jstep-icon">💡</div>
+            <div class="jstep-body">
+              <h4>문제의 근본 원인을 정의했습니다</h4>
+              <p>개별 기록의 문제가 아니라, 정형·비정형 데이터가 분리되어 존재하고 이를 통합적으로 활용할 구조가 없다는 데서 비롯된다고 판단했습니다. 비정형 기록에 자동완성을 도입해 일관성을 높이고, 분산된 환자 정보를 연결·요약해 파악 시간을 줄이며, 임상 경험이 부족한 상황을 보조하는 AI 프리셉터가 필요하다는 방향을 구체화했습니다.</p>
+            </div>
+          </div>
+
+          <div class="journey-step">
+            <div class="jstep-icon">🚀</div>
+            <div class="jstep-body">
+              <h4>직접 만드는 개발자로 전환 중입니다</h4>
+              <p>KOSTA 생성형 AI Full-Stack 개발자 양성과정에서 프론트앤드·백앤드·AI를 학습하며, 정형·비정형 데이터를 통합 활용하고 상황에 맞는 환자 정보를 제공하는 시스템 구현을 목표로 성장하고 있습니다.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clinical Domain Insight -->
+  <section id="insight">
+    <div class="container reveal">
+      <p class="section-label">Clinical Domain Insight</p>
+      <h2 class="section-title">왜 현장을 아는 개발자인가?</h2>
+      <div class="insight-grid">
+
+        <div class="insight-card">
+          <div class="insight-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+          </div>
+          <h3>현장의 페인 포인트 이해</h3>
+          <p>EMR 입력의 번거로움, 처방 오류의 위험성 등 의료진이 실제 겪는 불편함을 개발자의 언어로 번역합니다.</p>
+        </div>
+
+        <div class="insight-card insight-card--featured">
+          <div class="insight-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="10" y1="13" x2="10" y2="13"/><line x1="14" y1="13" x2="14" y2="13"/>
+              <polyline points="9 17 10 16 12 18 14 16 15 17"/>
+            </svg>
+          </div>
+          <h3>데이터의 맥락 파악</h3>
+          <p>단순한 숫자가 아닌 환자의 히스토리와 임상적 의미를 파악하여, 보다 정확한 AI 학습용 레이블링이 가능합니다.</p>
+        </div>
+
+        <div class="insight-card">
+          <div class="insight-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9" y="2" width="6" height="4" rx="1"/>
+              <path d="M5 6h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1z"/>
+              <line x1="9" y1="12" x2="15" y2="12"/>
+              <line x1="9" y1="16" x2="13" y2="16"/>
+            </svg>
+          </div>
+          <h3>병원 워크플로우 최적화</h3>
+          <p>새로운 솔루션이 도입될 때 의료진의 업무 흐름을 방해하지 않는 매끄러운 UX/UI를 설계할 수 있습니다.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About (Bento Grid) -->
+  <section id="about">
+    <div class="container reveal">
+      <p class="section-label">About</p>
+      <h2 class="section-title">저에 대해</h2>
+      <div class="bento">
+
+        <div class="card card-wide">
+          <div class="card-icon">🏥</div>
+          <h3>의료 현장에서 AI로</h3>
+          <p>인터벤션 영상의학 센터에서 간호사로 근무하며, EMR 내 정형·비정형 데이터가 분리된 채 활용되지 못하는 구조적 한계를 직접 체감했습니다. 비정형 기록의 일관성 부재, 분산된 환자 정보로 인한 파악 지연 등 현장의 실질적 문제를 해결하기 위해 의료 AI 개발자로 전환 중입니다. 기능 구현을 넘어, 문제의 원인을 구조적으로 이해하고 해결하는 개발자를 목표로 합니다.</p>
+        </div>
+
+        <div class="card card-small" style="display:flex;flex-direction:column;justify-content:center;">
+          <div class="stat-number">2년+</div>
+          <p>의료 현장 실무 경험</p>
+        </div>
+
+        <div class="card card-half">
+          <div class="card-icon">🛠</div>
+          <h3>기술 스택</h3>
+          <div class="skills-grid">
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">html / css</span>
+            <span class="skill-tag">LLM / RAG</span>
+            <span class="skill-tag">Docker / AWS</span>
+            <span class="skill-tag">Git / Github</span>
+          </div>
+        </div>
+
+        <div class="card card-half">
+          <div class="card-icon">🤖</div>
+          <h3>AI에 대한 관심</h3>
+          <p><strong style="color:#c4b5fd;">AIPD(AI 프롬프트 디자이너)</strong> 자격을 바탕으로 LLM 원리와 프롬프트 설계를 학습한 후, 의료 문서 요약·HIS 연동 AI 시스템으로 관심을 확장했습니다. 최근에는 HIS 데이터를 Graph DB로 구조화하여 GraphRAG에 활용하는 방식, vLLM을 활용한 추론 최적화, 의료 디바이스 AI 연동으로 탐색 영역을 넓히고 있습니다.</p>
+        </div>
+
+        <div class="card card-small" style="display:flex;flex-direction:column;justify-content:center;">
+          <div class="stat-number">3개</div>
+          <p>보유 자격증</p>
+        </div>
+
+        <div class="card card-wide">
+          <div class="card-icon">🎯</div>
+          <h3>현재 목표</h3>
+          <p>의료 현장의 언어를 아는 AI 엔지니어로서, 실제 의료 서비스의 품질과 효율을 높이는 모델·시스템 개발에 기여하고 싶습니다. 빠르게 환경에 적응하고, 문제 발생 시 원인을 분석해 개선 방향을 제시할 수 있는 인재로 성장하겠습니다.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="container reveal">
+      <p class="section-label">Work</p>
+      <h2 class="section-title">주요 프로젝트</h2>
+
+      <!-- Project: Smart Clinical Onboarding Assistant -->
+      <div class="pdetail-card">
+        <div class="pdetail-header">
+          <h3 class="pdetail-title">Smart Clinical Onboarding Assistant (RAG)</h3>
+          <p class="pdetail-sub">부서별 맞춤형 인수인계 및 업무 매뉴얼 AI 가이드</p>
+          <div class="project-tags" style="margin-top:16px;">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">LangChain</span>
+            <span class="project-tag">RAG</span>
+            <span class="project-tag">Vector DB</span>
+            <span class="project-tag">React</span>
+            <span class="project-tag">OpenAI</span>
+          </div>
+        </div>
+
+        <div class="pdetail-grid">
+
+          <div class="pdetail-block">
+            <div class="pdetail-block-head">
+              <span class="pdetail-icon pdetail-icon--red">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                </svg>
+              </span>
+              <h4>문제 정의</h4>
+            </div>
+            <p>병동/부서마다 상이한 업무 방식과 부족한 교육 시간으로 인해 신규 입사자가 실무에서 겪는 질문의 어려움과 업무 적응 지연.</p>
+          </div>
+
+          <div class="pdetail-block">
+            <div class="pdetail-block-head">
+              <span class="pdetail-icon pdetail-icon--blue">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+                </svg>
+              </span>
+              <h4>해결을 위한 AI 기술</h4>
+            </div>
+            <p>LLM + RAG (Retrieval-Augmented Generation), Vector DB (Chroma), Embedding (OpenAI/HuggingFace), LangChain.</p>
+          </div>
+
+          <div class="pdetail-block">
+            <div class="pdetail-block-head">
+              <span class="pdetail-icon pdetail-icon--green">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+                </svg>
+              </span>
+              <h4>개발 과정 요약</h4>
+            </div>
+            <ul class="pdetail-list">
+              <li>React 기반 실시간 채팅 UI 구현</li>
+              <li>부서별 내부 문서(PDF, Markdown) 청킹 및 임베딩 처리</li>
+              <li>벡터 데이터베이스 연동 및 RAG 파이프라인 구축</li>
+              <li>일반 질문(LLM)과 문서 기반 질문(RAG) 하이브리드 검색 구현</li>
+              <li>문서 최신화를 위한 관리자용 CRUD 기능 및 답변 가독성 후처리</li>
+            </ul>
+          </div>
+
+          <div class="pdetail-block">
+            <div class="pdetail-block-head">
+              <span class="pdetail-icon pdetail-icon--purple">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/>
+                </svg>
+              </span>
+              <h4>기대 효과</h4>
+            </div>
+            <p>신규 인력 교육 시간 및 비용 절감, 실무 공백 시 질문 창구 제공으로 인한 심리적 안정감 및 업무 숙달 속도 향상, 프리셉터의 반복 업무 감소.</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <div class="container reveal">
+      <p class="section-label">Experience & Education</p>
+      <h2 class="section-title">경험 & 경력</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <p class="timeline-date">2024.02 — 2026.02</p>
+          <p class="timeline-role">간호사 (인터벤션 영상의학 센터 시술팀)</p>
+          <p class="timeline-company">서울88의원</p>
+          <p class="timeline-desc">인터벤션 영상의학 센터 시술팀 간호사로 근무. 정형 데이터(처방·검사)와 비정형 기록(간호기록·경과기록)이 연결되지 않아 환자 파악에 시간이 소요되고, 작성자마다 다른 비정형 기록 표현 방식으로 해석 부담이 발생함을 반복 경험. 이를 구조적 문제로 인식하고 통합 활용 시스템의 필요성을 구체화한 계기.</p>
+        </div>
+
+        <div class="timeline-item">
+          <p class="timeline-date">임상 실습</p>
+          <p class="timeline-role">다기관 임상 실습 — 다양한 EMR 시스템 경험</p>
+          <p class="timeline-company">국립암센터 · 한림대동탄병원 · 홍성의료원 · 안성성모병원 · 김포우리병원 </p>
+          <p class="timeline-desc">5개 의료기관 실습을 통해 기관별로 상이한 EMR 시스템을 직접 운용하며, 데이터 입력 방식·인터페이스·워크플로우의 차이를 체계적으로 경험. 현장 중심의 시스템 비교 관점을 갖추게 된 계기.</p>
+        </div>
+
+      </div>
+
+      <!-- 관련 교육 현황 -->
+      <div style="margin-top: 56px;">
+        <h2 class="section-title">관련 교육 현황</h2>
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <p class="timeline-date">2025 — 현재</p>
+            <p class="timeline-role">생성형 AI를 활용한 Full-Stack 개발자 양성과정 <span style="font-size:.75rem; background:rgba(74,127,193,.12); color:var(--accent); padding:2px 10px; border-radius:999px; vertical-align:middle; margin-left:6px;">이수 중</span></p>
+            <p class="timeline-company">KOSTA (한국소프트웨어기술진흥협회)</p>
+            <p class="timeline-desc">Frontend, Backend, AI 등을 학습하며 팀 프로젝트 수행, 오류를 직접 해결하며 시스템 이해도를 높이는 방식으로 성장 중.</p>
+          </div>
+
+          <div class="timeline-item">
+            <p class="timeline-date">2024.03</p>
+            <p class="timeline-role">정기 2회 프롬프트디자이너 양성 교육 <span style="font-size:.75rem; background:rgba(74,127,193,.12); color:var(--accent); padding:2px 10px; border-radius:999px; vertical-align:middle; margin-left:6px;">수료</span></p>
+            <p class="timeline-company">한국소프트웨어기술인협회</p>
+            <p class="timeline-desc">LLM 동작 원리 및 프롬프트 설계 방법론을 학습. AIPD(AI 프롬프트 디자이너) 취득</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- 자격증 -->
+      <div style="margin-top: 56px;">
+        <p class="section-label" style="margin-bottom: 24px;">Certifications</p>
+        <div style="display:flex; flex-wrap:wrap; gap:14px;">
+          <div class="card" style="flex:1; min-width:200px; padding:20px 24px;">
+            <div class="card-icon" style="font-size:1.5rem; margin-bottom:10px;">📜</div>
+            <h3 style="font-size:.95rem;">간호사 면허</h3>
+            <p style="font-size:.8rem; margin-top:4px;">2023.02 · 보건복지부</p>
+          </div>
+          <div class="card" style="flex:1; min-width:200px; padding:20px 24px; border-color: rgba(74,127,193,.35);">
+            <div class="card-icon" style="font-size:1.5rem; margin-bottom:10px;">🤖</div>
+            <h3 style="font-size:.95rem;">AIPD <span style="font-size:.7rem; background:rgba(74,127,193,.15); color:var(--accent); padding:2px 8px; border-radius:999px; vertical-align:middle;">AI 프롬프트 디자이너</span></h3>
+            <p style="font-size:.8rem; margin-top:4px;">2024.03 · 한국소프트웨어기술인협회</p>
+            <p style="font-size:.78rem; color:var(--accent); margin-top:6px;">LLM 동작 원리 및 프롬프트 설계</p>
+          </div>
+          <div class="card" style="flex:1; min-width:200px; padding:20px 24px;">
+            <div class="card-icon" style="font-size:1.5rem; margin-bottom:10px;">❤️</div>
+            <h3 style="font-size:.95rem;">BLS Provider</h3>
+            <p style="font-size:.8rem; margin-top:4px;">2021.10 · American Heart Association</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container reveal">
+      <div class="contact-inner">
+
+        <div class="contact-left">
+          <p class="section-label">Contact</p>
+          <h2>함께 만들어요</h2>
+          <p class="contact-desc">의료 AI 분야의 새로운 기회나 협업 제안을 환영합니다. 아래 폼으로 바로 메시지를 보내주세요.</p>
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <span class="contact-info-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </span>
+              <span>sjsong0303@naver.com</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="from_name">이름</label>
+            <input type="text" id="from_name" name="from_name" placeholder="홍길동" required />
+          </div>
+          <div class="form-group">
+            <label for="from_email">이메일</label>
+            <input type="email" id="from_email" name="from_email" placeholder="example@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">제목</label>
+            <input type="text" id="subject" name="subject" placeholder="협업 제안 / 채용 문의 등" required />
+          </div>
+          <div class="form-group">
+            <label for="message">메시지</label>
+            <textarea id="message" name="message" rows="5" placeholder="메시지를 입력해 주세요." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary contact-submit" id="submitBtn">
+            <span id="submitText">✉ 메시지 보내기</span>
+            <span id="submitSpinner" style="display:none;">전송 중...</span>
+          </button>
+          <div class="form-result" id="formResult"></div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>© 2026 송제석 · Song Je Seok</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
